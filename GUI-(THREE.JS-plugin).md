@@ -15,4 +15,4 @@ function animate() {
   //...
 }
 ```
-> fully working example @ [url]
+> fully working example @ https://git.io/vuDcx
