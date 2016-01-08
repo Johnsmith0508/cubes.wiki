@@ -1,2 +1,3 @@
 ##Cubes Wiki
-[test](./Getting-Started)
+- [Home](./)
+- [Getting Started](./Getting-Started)
