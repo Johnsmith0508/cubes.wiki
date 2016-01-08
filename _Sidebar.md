@@ -4,3 +4,4 @@
 
 ##Gui.js Pages
 - [Home](./GUI-(THREE.JS-plugin))
+- [Functions](./GUI-Functions)
