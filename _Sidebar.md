@@ -2,5 +2,5 @@
 - [Home](./)
 - [Getting Started](./Getting-Started)
 
-##Other Pages
-- [GUI.js](./GUI-(THREE.JS-plugin))
+##Gui.js Pages
+- [Home](./GUI-(THREE.JS-plugin))
