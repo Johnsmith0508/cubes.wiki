@@ -26,3 +26,4 @@ gui.addElement(new THREE.Object3D()).position.set(2,3,0);
 
 while this may look confusing at first, it is actually quite simple.
 The function returns the object that was passed, so we can construct a new object in the params.
+Then we just move the object to it's new position (2,3).
