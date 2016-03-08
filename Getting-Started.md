@@ -4,9 +4,10 @@ the server requires:
 `npm` & `node.js`
 to be installed.
 
-To begin: `npm install`
+To begin: `node quickstart.js` to configure the server.
+ Then, `npm install`
 to install all required libraries.
-Then `node main.js` to start the server. Now, just point your browser to `loacalhost:3000` to see your wonderful game.
+Finaly `node main.js` to start the server. Now, just point your browser to `loacalhost:3000` to see your wonderful game.
 
 Customization
 -------------
